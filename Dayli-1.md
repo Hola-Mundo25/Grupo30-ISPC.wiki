@@ -1,0 +1,2 @@
+- Fecha:20/05/2025
+- En esta reunión estuvimos presente todo el equipo, se realizó la Planificación de Sprint (Planning), se acordó nombre y características del Proyecto "Viajeros Conectados".
